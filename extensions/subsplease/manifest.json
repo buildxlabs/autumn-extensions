@@ -1,0 +1,17 @@
+{
+  "id": "subsplease",
+  "name": "SubsPlease",
+  "author": "buildxlabs",
+  "version": "1.0.0",
+  "api_version": 1,
+  "type": "torrent-provider",
+  "runtime": "luau",
+  "permissions": {
+    "hosts": ["subsplease.org"]
+  },
+  "payload_url": "https://raw.githubusercontent.com/buildxlabs/autumn-extensions/main/extensions/subsplease/main.luau",
+  "sha256": "ae5e78af926b7941e707520b2df2ac65479eeec457843503ef600352ac9e147e",
+  "description": "Search SubsPlease anime releases.",
+  "license": "MIT",
+  "website": "https://subsplease.org"
+}
